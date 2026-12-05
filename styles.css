@@ -30,6 +30,12 @@ body {
     div.MenuPr {
         background: #3f5457;
     }
+    #map.leaflet-container {
+        background: #1f2426;
+    }
+    #map .leaflet-tile-pane {
+        filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+    }
 }
 
 @media (prefers-color-scheme: light) {
